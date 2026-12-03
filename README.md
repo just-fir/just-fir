@@ -1,4 +1,5 @@
 ```
+$ fortune | cowsay 
  ___________________________
 < To fail is to stop trying >
  ---------------------------
@@ -7,5 +8,8 @@
             (__)\  ~fir  )\/\
                 ||----- |
                 ||     ||
+
+$ fortune
+You are loved! 💛
 ```
 
